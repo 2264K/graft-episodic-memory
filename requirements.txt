@@ -1,0 +1,6 @@
+torch>=2.1
+transformers>=4.38
+numpy>=1.24
+scipy>=1.10      # optional: scripts/p2_paired_stats.py falls back to a pure-Python
+                  # exact binomial test if scipy is unavailable
+matplotlib>=3.7  # only needed for scripts/fig1_overview.py, fig2_chain.py, fig3_load_scaling.py

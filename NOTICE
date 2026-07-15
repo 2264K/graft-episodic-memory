@@ -1,0 +1,14 @@
+graft-episode-memory
+Copyright 2026 Raen2264 (pseudonymous independent researcher)
+
+This product includes software developed as a companion to the paper:
+
+  Raen2264. "GRAFT: Learning LM-Native Latent Addressing for Episode-Scoped
+  Memory in Frozen Transformers." 2026.
+
+If you use this code or build on the ideas in the accompanying paper,
+please cite it (see README.md). Attribution must retain the "Raen2264"
+author name (pseudonym) as it appears in the paper.
+
+Any redistribution of this software must retain this NOTICE file,
+the LICENSE file (Apache-2.0), and the copyright line above.
