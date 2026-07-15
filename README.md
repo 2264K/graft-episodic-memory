@@ -149,8 +149,10 @@ read-mode decomposition, chain-derailment diagnostics, anti-triviality controls)
 
 ```
 Raen2264. GRAFT: Learning LM-Native Latent Addressing for Episode-Scoped Memory
-in Frozen Transformers. 2026.
+in Frozen Transformers. Zenodo, 2026. https://doi.org/10.5281/zenodo.21367960
 ```
+
+Paper (preprint, v1): https://doi.org/10.5281/zenodo.21367960
 
 The author name **Raen2264** is a pseudonym; please retain it exactly as written.
 
